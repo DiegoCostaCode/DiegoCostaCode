@@ -4,10 +4,13 @@
 
 Currently **Automation Engineer @ Accenture** — Java, Spring Boot, Python, REST APIs, RPA, Cloud Functions, Legacy System Integration.
 
+[**LinkedIn**](https://www.linkedin.com/in/diegocostacs/) • [**Portfolio**](https://meet-diego.vercel.app/)
+
 ---
 
-## 💡 Key Achievement
-**Automated legacy banking workflow** reducing SLA from **10 minutes → 1 minute** (90% productivity gain, ~350 monthly operations impacted)
+## 💡 Key Achievements
+- **Automated legacy banking workflow** → Reduced SLA from **10 minutes → 1 minute** (90% productivity gain, ~350 monthly operations impacted)
+- **CI/CD Pipeline Architecture** — Designed and implemented Jenkins + GitLab pipeline (aligned with Lean Six Sigma Yellow Belt expertise)
 
 ---
 
@@ -26,7 +29,7 @@ Currently **Automation Engineer @ Accenture** — Java, Spring Boot, Python, RES
 *Innovation Santander, Financial Automation*
 - Develop & maintain RPAs and APIs (Java/Python) for end-to-end financial process automation
 - Legacy system integration: Selenium, PlayWright, Py3270 (mainframe), REST APIs
-- Event-driven workflows: Cloud Functions, Schedulers, RabbitMQ
+- Event-driven workflows: Cloud Functions, Schedulers, webhook integrations
 - **Impact:** Reduced manual banking operations SLA from 10→1 min; 350+ operations/month; 90% efficiency gain
 
 **Vivo Telefônica** — Full Stack Developer (Aug 2024–Apr 2025)  
@@ -60,5 +63,3 @@ Why this project builds my mid-level trajectory:
 
 ## 📍 Location & Availability
 São Paulo, SP • Hybrid/On-site • English: Advanced (reading, writing, conversation)
-
-**GitHub** • **LinkedIn** • **Portfolio**
