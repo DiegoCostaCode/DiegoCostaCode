@@ -78,15 +78,15 @@ I embrace an **AI-native, spec-driven workflow** using **Claude Code CLI** to ac
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=kotlin,java,spring,react,angular,ts,rust,go&perline=8&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=kotlin,java,spring,react,angular,ts,rust,go&perline=8&theme=light" />
-    <img src="https://skillicons.dev/icons?i=kotlin,java,spring,react,angular,ts,rust,go&perline=8&theme=dark" alt="Languages and Frameworks: Kotlin, Java, Spring, React, Angular, TypeScript, Rust, Go" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=kotlin%2Cjava%2Cspring%2Creact%2Cangular%2Cts%2Crust%2Cgo&perline=8&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=kotlin%2Cjava%2Cspring%2Creact%2Cangular%2Cts%2Crust%2Cgo&perline=8&theme=light" />
+    <img src="https://skillicons.dev/icons?i=kotlin%2Cjava%2Cspring%2Creact%2Cangular%2Cts%2Crust%2Cgo&perline=8&theme=dark" alt="Languages and Frameworks: Kotlin, Java, Spring, React, Angular, TypeScript, Rust, Go" />
   </picture>
   <br />
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,kafka,rabbitmq,postgres,kubernetes,aws,docker,githubactions&perline=8&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,kafka,rabbitmq,postgres,kubernetes,aws,docker,githubactions&perline=8&theme=light" />
-    <img src="https://skillicons.dev/icons?i=python,kafka,rabbitmq,postgres,kubernetes,aws,docker,githubactions&perline=8&theme=dark" alt="Infrastructure and Messaging: Python, Kafka, RabbitMQ, PostgreSQL, Kubernetes, AWS, Docker, GitHub Actions" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Ckafka%2Crabbitmq%2Cpostgres%2Ckubernetes%2Caws%2Cdocker%2Cgithubactions&perline=8&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python%2Ckafka%2Crabbitmq%2Cpostgres%2Ckubernetes%2Caws%2Cdocker%2Cgithubactions&perline=8&theme=light" />
+    <img src="https://skillicons.dev/icons?i=python%2Ckafka%2Crabbitmq%2Cpostgres%2Ckubernetes%2Caws%2Cdocker%2Cgithubactions&perline=8&theme=dark" alt="Infrastructure and Messaging: Python, Kafka, RabbitMQ, PostgreSQL, Kubernetes, AWS, Docker, GitHub Actions" />
   </picture>
 </p>
 
