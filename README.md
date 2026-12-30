@@ -96,21 +96,21 @@ I embrace an **AI-native, spec-driven workflow** using **Claude Code CLI** to ac
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=DiegoCostaCode&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=3FB950&text_color=C9D1D9" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=DiegoCostaCode&show_icons=true&hide_border=true&bg_color=F6F8FA&title_color=0969DA&icon_color=1A7F37&text_color=24292F" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=DiegoCostaCode&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=3FB950&text_color=C9D1D9" alt="Diego's GitHub Stats" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=DiegoCostaCode&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=3FB950&text_color=C9D1D9" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=DiegoCostaCode&show_icons=true&hide_border=true&bg_color=F6F8FA&title_color=0969DA&icon_color=1A7F37&text_color=24292F" />
+    <img height="165" src="https://github-stats-extended.vercel.app/api?username=DiegoCostaCode&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=3FB950&text_color=C9D1D9" alt="Diego's GitHub Stats" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=DiegoCostaCode&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=DiegoCostaCode&layout=compact&hide_border=true&bg_color=F6F8FA&title_color=0969DA&text_color=24292F" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DiegoCostaCode&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Top Languages" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=DiegoCostaCode&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=DiegoCostaCode&layout=compact&hide_border=true&bg_color=F6F8FA&title_color=0969DA&text_color=24292F" />
+    <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=DiegoCostaCode&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Top Languages" />
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=DiegoCostaCode&bg_color=0D1117&color=C9D1D9&line=58A6FF&point=3FB950&area=true&area_color=58A6FF&hide_border=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=DiegoCostaCode&bg_color=F6F8FA&color=24292F&line=0969DA&point=1A7F37&area=true&area_color=0969DA&hide_border=true" />
-    <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=DiegoCostaCode&bg_color=0D1117&color=C9D1D9&line=58A6FF&point=3FB950&area=true&area_color=58A6FF&hide_border=true" alt="Diego's GitHub Activity Graph" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=DiegoCostaCode&hide_border=true&background=0D1117&ring=58A6FF&fire=3FB950&currStreakLabel=58A6FF&sideLabels=C9D1D9&currStreakNum=F0F6FC&sideNums=F0F6FC&dates=8B949E" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=DiegoCostaCode&hide_border=true&background=F6F8FA&ring=0969DA&fire=1A7F37&currStreakLabel=0969DA&sideLabels=24292F&currStreakNum=1F2328&sideNums=1F2328&dates=57606A" />
+    <img height="165" src="https://streak-stats.demolab.com/?user=DiegoCostaCode&hide_border=true&background=0D1117&ring=58A6FF&fire=3FB950&currStreakLabel=58A6FF&sideLabels=C9D1D9&currStreakNum=F0F6FC&sideNums=F0F6FC&dates=8B949E" alt="Diego's GitHub Streak" />
   </picture>
 </p>
