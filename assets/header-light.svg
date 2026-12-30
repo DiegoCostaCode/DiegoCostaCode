@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 212" width="900" height="212" role="img" aria-label="Diego Costa — Software Engineer at Cobli">
+  <defs>
+    <linearGradient id="bg-light" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="60%" stop-color="#F6F8FA" />
+      <stop offset="100%" stop-color="#EFF4FA" />
+    </linearGradient>
+    <radialGradient id="glow-blue-l" cx="82%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#0969DA" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#0969DA" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow-green-l" cx="18%" cy="92%" r="42%">
+      <stop offset="0%" stop-color="#1A7F37" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#1A7F37" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="dots-light" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.8" fill="#000000" fill-opacity="0.06" />
+    </pattern>
+    <clipPath id="card-clip-l">
+      <rect x="1" y="1" width="898" height="210" rx="12" />
+    </clipPath>
+  </defs>
+
+  <!-- Main card -->
+  <g clip-path="url(#card-clip-l)">
+    <rect x="0" y="0" width="900" height="212" fill="url(#bg-light)" />
+    <rect x="0" y="0" width="900" height="212" fill="url(#dots-light)" />
+    <rect x="0" y="0" width="900" height="212" fill="url(#glow-blue-l)" />
+    <rect x="0" y="0" width="900" height="212" fill="url(#glow-green-l)" />
+  </g>
+  <rect x="0.75" y="0.75" width="898.5" height="210.5" rx="12" fill="none" stroke="#D0D7DE" stroke-width="1.2" />
+
+  <!-- Top status pill -->
+  <rect x="34" y="28" width="298" height="24" rx="12" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1" />
+  <circle cx="48" cy="40" r="3.5" fill="#1A7F37" />
+  <text x="59" y="43.8" fill="#24292F" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="0.6">SOFTWARE ENGINEER @ COBLI · SP, BR</text>
+
+  <!-- Name & tagline -->
+  <text x="34" y="102" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="-1">Diego Costa</text>
+  <text x="34" y="131" fill="#57606A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15">Full-stack &amp; event-driven engineering — Kotlin, React, Kafka &amp; K8s.</text>
+
+  <!-- Stack pills -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" text-anchor="middle">
+    <rect x="34" y="156" width="56" height="24" rx="6" fill="#FFFFFF" stroke="#D0D7DE" />
+    <text x="62" y="171.5" fill="#8250DF">Kotlin</text>
+
+    <rect x="98" y="156" width="58" height="24" rx="6" fill="#FFFFFF" stroke="#D0D7DE" />
+    <text x="127" y="171.5" fill="#1A7F37">Spring</text>
+
+    <rect x="164" y="156" width="52" height="24" rx="6" fill="#FFFFFF" stroke="#D0D7DE" />
+    <text x="190" y="171.5" fill="#0969DA">React</text>
+
+    <rect x="224" y="156" width="52" height="24" rx="6" fill="#FFFFFF" stroke="#D0D7DE" />
+    <text x="250" y="171.5" fill="#1F2328">Kafka</text>
+
+    <rect x="284" y="156" width="44" height="24" rx="6" fill="#FFFFFF" stroke="#D0D7DE" />
+    <text x="306" y="171.5" fill="#0969DA">K8s</text>
+
+    <rect x="336" y="156" width="44" height="24" rx="6" fill="#FFFFFF" stroke="#D0D7DE" />
+    <text x="358" y="171.5" fill="#9A6700">AWS</text>
+
+    <rect x="388" y="156" width="48" height="24" rx="6" fill="#FFFFFF" stroke="#D0D7DE" />
+    <text x="412" y="171.5" fill="#BC4C00">Rust</text>
+
+    <rect x="444" y="156" width="38" height="24" rx="6" fill="#FFFFFF" stroke="#D0D7DE" />
+    <text x="463" y="171.5" fill="#0550AE">Go</text>
+  </g>
+
+  <!-- Right terminal card -->
+  <rect x="548" y="26" width="318" height="160" rx="10" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1" />
+  <line x1="548" y1="52" x2="866" y2="52" stroke="#E5E9EE" stroke-width="1" />
+  <circle cx="564" cy="39" r="3.5" fill="#FF5F56" />
+  <circle cx="577" cy="39" r="3.5" fill="#FFBD2E" />
+  <circle cx="590" cy="39" r="3.5" fill="#27C93F" />
+  <text x="707" y="42.5" fill="#6E7781" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" text-anchor="middle">diego@cobli ~</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">
+    <text x="564" y="75" fill="#1A7F37">$</text>
+    <text x="577" y="75" fill="#1F2328">whoami --now</text>
+
+    <text x="564" y="99" fill="#6E7781">role</text>
+    <text x="634" y="99" fill="#0969DA">swe @ cobli</text>
+
+    <text x="564" y="119" fill="#6E7781">stack</text>
+    <text x="634" y="119" fill="#24292F">kotlin · spring · react</text>
+
+    <text x="564" y="139" fill="#6E7781">events</text>
+    <text x="634" y="139" fill="#24292F">kafka · outbox · rabbitmq</text>
+
+    <text x="564" y="159" fill="#6E7781">infra</text>
+    <text x="634" y="159" fill="#24292F">aws ec2 · k8s · oci</text>
+
+    <text x="564" y="177" fill="#6E7781">workflow</text>
+    <text x="634" y="177" fill="#1A7F37">spec-driven · claude code</text>
+  </g>
+</svg>
